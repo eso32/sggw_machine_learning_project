@@ -1,0 +1,7 @@
+*.joblib
+*.parquet
+/extracted
+/raw_data
+/models
+/model_data
+/catboost_info
